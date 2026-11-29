@@ -1,7 +1,7 @@
 import { Component } from 'react';
 import Toolbar from './Toolbar';
 import ProjectList from './ProjectList';
-import { projectsData } from '../data';
+import { projectsData } from './data/projects';
 
 class Portfolio extends Component {
   constructor(props) {
